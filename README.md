@@ -6,7 +6,7 @@
 ![Status](https://img.shields.io/badge/Stage-02%20Completed-success?style=flat-square)
 
 ## Series Navigation & Prerequisites
-* **Previous Step (Prerequisite):** [corp-net-01-core-segmentation](https://github.com/YOUR_USERNAME/corp-net-01-core-segmentation) (Core L2/L3 Segmentation & DHCP)
+* **Previous Step (Prerequisite):** [corp-net-01-core-segmentation](https://github.com/M23K23/corp-net-01-core-segmentation) (Core L2/L3 Segmentation & DHCP)
 * **Current Step:** `corp-net-02-ssh-l2-l3-hardening` (Telnet Deactivation, SSHv2, L2 Hardening & Extended ACLs)
 * **Next Step:** `corp-net-03-nat-dmz-monitoring` *(Coming soon)*
 

@@ -6,7 +6,7 @@
 ![Status](https://img.shields.io/badge/Stage-02%20Completed-success?style=flat-square)
 
 ## Навігація по серії та передумови
-* **Попередній етап (передумова):** [corp-net-01-core-segmentation](https://github.com/YOUR_USERNAME/corp-net-01-core-segmentation) (Базова сегментація та DHCP)
+* **Попередній етап (передумова):** [corp-net-01-core-segmentation](https://github.com/M23K23/corp-net-01-core-segmentation) (Базова сегментація та DHCP)
 * **Поточний етап:** `corp-net-02-ssh-l2-l3-hardening` (Відмова від Telnet, SSHv2, L2 Hardening та Extended ACL)
 * **Наступний етап:** `corp-net-03-nat-dmz-monitoring` *(У розробці)*
 
