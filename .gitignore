@@ -1,0 +1,9 @@
+# Тимчасові та резервні файли Packet Tracer
+*.pkt.bak
+*.pkz
+*.log
+
+# Системні файли
+.DS_Store
+Thumbs.db
+desktop.ini
